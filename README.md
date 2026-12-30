@@ -76,4 +76,4 @@ baggage-handling-rfid/
 
 ## Historical calendar
 
-The author supplied March 3–July 16, 2026 as the development period. The historical calendar commits are reconstructed during publication. They mark dates within that period, with an assigned noon timestamp, and do not establish the exact task performed on each date. The supplied source folder contains no original Git history.
+The author supplied March 3–July 16, 2026 as the development period. The historical calendar is reconstructed during publication, using weekdays, weekends in the final two weeks, and Moroccan holiday exclusions. Its varying entry volumes and timestamps are assigned for presentation. They do not establish original daily work or commit counts. The supplied source folder contains no original Git history. See the historical publication notes for the schedule and references.
