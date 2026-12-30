@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   calendar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
         with:
@@ -23,4 +23,6 @@ jobs:
       - name: Add explicitly reconstructed historical records
         run: python3 tools/reconstruct_history.py
       - name: Publish confirmed calendar
-        run: git push origin HEAD:main
+        run: |
+          git pull --rebase origin main
+          git push origin HEAD:main
