@@ -1,0 +1,8 @@
+*.lck
+*.tmp
+__pycache__/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+/siemens/tia-portal-project.zip

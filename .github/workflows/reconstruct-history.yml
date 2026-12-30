@@ -1,0 +1,26 @@
+name: Reconstruct confirmed project calendar
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/reconstruct-history.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-calendar
+  cancel-in-progress: false
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Add explicitly reconstructed historical records
+        run: python3 tools/reconstruct_history.py
+      - name: Publish confirmed calendar
+        run: git push origin HEAD:main
